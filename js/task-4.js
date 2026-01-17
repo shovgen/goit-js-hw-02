@@ -3,19 +3,22 @@ function getShippingCost(country) {
     let prise;
     switch (country)
     {
+     
+         
+        case "China":
+            prise = 100;
+           
+            break;
+        case "Chile":
+            prise = 250;
+            break;
+        
         case "Australia":
             prise = 170;
           
             break;
-         
-         case "Germany":
-            prise = 100;
            
-            break;
-         case "Chile":
-            prise = 250;
-           
-            break;  
+        
         case "Jamaica":
             prise = 120;
        
